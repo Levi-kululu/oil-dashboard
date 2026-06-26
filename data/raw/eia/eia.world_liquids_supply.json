@@ -1,0 +1,2979 @@
+{
+  "response": {
+    "total": 420,
+    "dateFormat": "YYYY-MM",
+    "frequency": "monthly",
+    "data": [
+      {
+        "period": "2027-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 110.880594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 110.9800507,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 110.6579699,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 110.026458,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 110.0267112,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 109.8436531,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 109.0679802,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 108.8844938,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 108.5989359,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 108.094224,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 107.8519004,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 106.7956454,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 104.6356706,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.5845891,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.0300787,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.68182068,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.32650839,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 94.23283414,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 94.19462351,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 93.71939278,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 94.53791014,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.31596646,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 107.3088565,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 105.9421818,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 107.8974945,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 108.4151745,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 108.3260399,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 108.6095396,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 107.5119291,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 106.9523374,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 105.8969154,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 104.7159637,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 104.2085445,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 104.5263274,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.0587018,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.5415736,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.641803,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.7555872,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.652395,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.3083057,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.469701,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.0890793,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.9833254,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.9899191,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.3545732,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.4705985,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.6661996,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.4145507,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.8818951,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.8866009,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 103.0957162,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.8419258,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.7401251,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.9918714,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.5114189,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.6073868,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.1170048,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.3298453,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.9819268,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.3837578,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.6561252,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.2856374,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.1239744,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.9517237,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.4228826,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.8777892,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.7554428,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.25126961,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.27075513,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.87269256,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.36641904,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.18035322,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.24792503,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.88635315,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.02853714,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.67705056,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.39061305,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.98919107,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 95.36563481,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 94.94678159,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 93.98410635,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 93.83628848,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.63317372,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 93.78317888,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 93.23677489,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 93.08957217,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.5128328,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.12650023,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.20122652,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.29137023,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 88.30882775,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 88.35233074,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.68841508,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.2701398,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.144088,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.1761364,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.7845682,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.8800482,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.3131065,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.41135594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.0659989,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.93325289,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.3853199,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.1260615,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.2124498,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.81761762,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.97609799,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.0140645,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.8955131,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.6740425,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 102.3532551,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.713922,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.8343644,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 101.3472162,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 100.3666325,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.93637261,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.84559032,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.6435194,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.37833547,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.03386155,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.73095639,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.57039833,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.18931136,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.549393,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.55115629,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.16409368,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.40643933,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.95047139,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.805773,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.10638371,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.41634729,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.39002842,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.08221106,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 99.23309401,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 98.08796758,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.88422201,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.73050635,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.73307722,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.67814968,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.15573877,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.59632534,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.85944081,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.82263706,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.59415739,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.91658205,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.92610707,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.49287222,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.23977712,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.54975182,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.60856531,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 97.08259004,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.39140941,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.24743352,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.1410533,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 95.11176224,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 95.24519454,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.42023284,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 95.74649974,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 96.20970139,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 94.98911262,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 94.50533065,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 94.058604,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 93.79100462,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 93.03412917,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 92.60710362,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 92.29284213,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 92.96542376,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 92.41166975,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 92.37887477,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 92.24559459,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.91626038,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.61014125,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 92.2355218,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 92.39336106,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.5394108,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.40396748,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.26424559,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.41251335,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.15387997,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.39157464,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.1693251,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.49230276,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.99940892,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.3700691,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.08203876,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.99379521,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.54071243,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.81726631,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.21945543,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.81908525,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 91.0838659,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.77165292,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.47770315,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 90.09516932,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 89.08381186,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 88.54625732,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 89.27075851,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 88.77083086,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 88.24149389,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.32419806,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.4833122,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.51928205,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 88.41384192,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 89.15467728,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 88.27729543,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 88.26624585,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.94584473,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.65609124,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.51666867,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.60147494,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.27673474,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.60535826,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.31725948,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.16616395,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 86.90215099,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 86.46236489,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.90807464,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 86.38108141,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 86.24190971,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.79230209,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.37911829,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.71558028,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.89006933,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.5981956,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.6478605,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.25662098,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.41180643,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 83.74852504,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.6185613,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.91208354,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 86.1725718,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.58400924,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 86.23002862,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 87.16714913,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 86.17817793,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 86.22432167,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.48769157,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.96360445,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.740259,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.66402923,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.76003394,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.22814633,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.46595868,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.71978,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 83.88101332,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.69365016,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.21298367,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.2242751,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.56858467,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.14576223,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.26881314,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.00136655,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.32093229,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.57010133,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.1050541,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.84829467,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.36223045,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.55321968,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.21915067,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.22749187,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.43340433,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.11202077,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.51563057,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.4549751,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.53102771,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.81864867,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 83.9686269,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.02144533,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.71180832,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.46165974,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.79749733,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 85.2879969,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.99793533,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.53778158,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.41349614,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.01775894,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.29457545,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.635215,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.786281,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 83.88915,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 83.33642519,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 84.39124323,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 83.774987,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 82.1304701,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 82.551167,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 82.67456413,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 82.77212031,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 82.7585661,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 82.81938173,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 81.47725742,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 81.11126515,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 80.06713698,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 79.28041838,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.72420823,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.88930343,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.59778634,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.64574896,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 79.78361395,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 79.30746518,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.51561694,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.06573213,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 79.01024262,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.72178908,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.26791268,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.71091703,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.87679897,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.44264295,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.7654159,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.10778156,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.60153565,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.80554548,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.67937571,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.19559919,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.93789527,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.42753277,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.42739182,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.86316175,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.7009345,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.71691062,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.28657469,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.91409663,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.92450124,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.1977582,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.31755081,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.27239709,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 79.9176022,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 79.22887911,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.86412713,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 78.66846448,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.76807937,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.21559269,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 77.46535657,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.92092256,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.3025737,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.25340967,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.67028626,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.62481459,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.31294738,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.31414663,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.71172589,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.5977407,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.67144285,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 73.04915578,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.10687357,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.27881756,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.69054126,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.09988367,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.65997752,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.36681014,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.68325956,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.68343448,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.51586574,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.4978952,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.20896061,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.65999976,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.97045392,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.59742251,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.70988597,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.89527527,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 76.48930996,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.05986335,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.16907206,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 75.32850152,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.81213867,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.36548717,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 73.45771075,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 72.95183311,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 73.75379008,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 74.3918508,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 73.93371832,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 73.9569399,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 73.43410953,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 73.59984209,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 73.01008112,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 72.46637176,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.99446191,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.49639524,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.93160796,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.74323152,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.48209808,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.54553484,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.66783645,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.59028257,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.2896427,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 71.18499076,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.8277392,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.52876031,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.93727672,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.45387753,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.31909526,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 69.27029095,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.31876542,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.32173646,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 69.40467409,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.24419806,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 69.84204613,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 70.11523489,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 69.7420141,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 69.34199198,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 68.75897104,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 68.09722519,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 68.23101665,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 68.5576008,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 68.15461763,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 67.78323455,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 68.13752261,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 68.21380942,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 68.4811594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-12",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 67.64416587,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-11",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 67.46932967,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-10",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 67.39754019,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-09",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 66.87611133,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-08",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 66.85056245,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-07",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 66.98625577,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-06",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 66.26332067,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-05",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 66.52720007,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-04",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 66.416975,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-03",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 67.15164813,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-02",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 67.80790414,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-01",
+        "seriesId": "PAPR_WORLD",
+        "seriesDescription": "Total World Petroleum Production",
+        "value": 67.7891749,
+        "unit": "million barrels per day"
+      }
+    ],
+    "description": "Monthly short term (18 month) projections using STEO model.  \r\n        Report and interactive projection data browser:  STEO (www.eia.gov/steo/)",
+    "id": "steo"
+  },
+  "request": {
+    "command": "/v2/seriesid/STEO.PAPR_WORLD.M",
+    "params": {
+      "frequency": "monthly",
+      "data": [
+        "value"
+      ],
+      "facets": {
+        "seriesId": [
+          "PAPR_WORLD"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "sort": [
+        {
+          "column": "period",
+          "direction": "desc"
+        }
+      ],
+      "offset": 0,
+      "length": 5000,
+      "api_key": "4ZzZPNEu36qhqtCuUGhOCqsxZXegjmR6AKO2hfZR"
+    },
+    "route": "steo"
+  },
+  "apiVersion": "2.1.13",
+  "ExcelAddInVersion": "2.1.0"
+}

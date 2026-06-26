@@ -1,0 +1,2300 @@
+{
+  "series_id": "eia.world_liquids_demand",
+  "name": "World Liquid Fuels Demand",
+  "category": "demand",
+  "frequency": "monthly",
+  "unit": "mbd",
+  "source": "EIA",
+  "source_url": "https://api.eia.gov/v2/seriesid/STEO.PATC_WORLD.M",
+  "source_tier": "official_forecast",
+  "data_nature": "official_estimate_or_forecast",
+  "is_estimate": true,
+  "is_forecast": true,
+  "is_proxy": false,
+  "requires_key": true,
+  "access_cost": "free_key",
+  "latest_observation": "2027-12",
+  "updated_at": "2026-06-26T04:27:07Z",
+  "points": [
+    {
+      "date": "1990-01",
+      "value": 67.4637562,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-02",
+      "value": 68.15830527,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-03",
+      "value": 67.27574383,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-04",
+      "value": 65.37471672,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-05",
+      "value": 65.38955824,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-06",
+      "value": 65.92893369,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-07",
+      "value": 66.57969124,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-08",
+      "value": 68.18216845,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-09",
+      "value": 65.4986188,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-10",
+      "value": 66.13703972,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-11",
+      "value": 66.70497919,
+      "is_forecast": false
+    },
+    {
+      "date": "1990-12",
+      "value": 67.33291774,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-01",
+      "value": 68.63516035,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-02",
+      "value": 67.35118871,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-03",
+      "value": 65.33336908,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-04",
+      "value": 65.51602688,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-05",
+      "value": 65.3336665,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-06",
+      "value": 65.80988294,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-07",
+      "value": 66.38627886,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-08",
+      "value": 66.60612534,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-09",
+      "value": 66.17068377,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-10",
+      "value": 68.21654646,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-11",
+      "value": 68.24225563,
+      "is_forecast": false
+    },
+    {
+      "date": "1991-12",
+      "value": 69.63977083,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-01",
+      "value": 68.50459202,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-02",
+      "value": 68.48440193,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-03",
+      "value": 67.60037905,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-04",
+      "value": 66.46769481,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-05",
+      "value": 64.19357881,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-06",
+      "value": 65.83851613,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-07",
+      "value": 66.62066288,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-08",
+      "value": 65.32970615,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-09",
+      "value": 66.93234382,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-10",
+      "value": 67.68476316,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-11",
+      "value": 68.40170069,
+      "is_forecast": false
+    },
+    {
+      "date": "1992-12",
+      "value": 70.28390691,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-01",
+      "value": 65.44920788,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-02",
+      "value": 68.72742092,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-03",
+      "value": 68.94716458,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-04",
+      "value": 65.86994559,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-05",
+      "value": 63.45301627,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-06",
+      "value": 66.04794475,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-07",
+      "value": 65.9702118,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-08",
+      "value": 65.35124081,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-09",
+      "value": 66.91976263,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-10",
+      "value": 66.89351003,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-11",
+      "value": 69.49807108,
+      "is_forecast": false
+    },
+    {
+      "date": "1993-12",
+      "value": 71.03562073,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-01",
+      "value": 67.79308582,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-02",
+      "value": 70.53479685,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-03",
+      "value": 68.97285793,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-04",
+      "value": 67.00581635,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-05",
+      "value": 65.40301415,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-06",
+      "value": 67.42093937,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-07",
+      "value": 66.93458052,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-08",
+      "value": 68.16120191,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-09",
+      "value": 68.20715991,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-10",
+      "value": 68.67630066,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-11",
+      "value": 69.91174865,
+      "is_forecast": false
+    },
+    {
+      "date": "1994-12",
+      "value": 71.84702062,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-01",
+      "value": 69.46588315,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-02",
+      "value": 72.04263634,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-03",
+      "value": 71.01408811,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-04",
+      "value": 68.21858309,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-05",
+      "value": 67.55652291,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-06",
+      "value": 68.61914723,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-07",
+      "value": 67.35394841,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-08",
+      "value": 69.25017023,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-09",
+      "value": 69.46726677,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-10",
+      "value": 69.46464392,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-11",
+      "value": 72.24593931,
+      "is_forecast": false
+    },
+    {
+      "date": "1995-12",
+      "value": 73.15346125,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-01",
+      "value": 72.51945682,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-02",
+      "value": 74.5648151,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-03",
+      "value": 72.78475051,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-04",
+      "value": 70.31049728,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-05",
+      "value": 69.40005184,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-06",
+      "value": 69.47296418,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-07",
+      "value": 70.9577448,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-08",
+      "value": 71.13192914,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-09",
+      "value": 70.81837301,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-10",
+      "value": 73.40720679,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-11",
+      "value": 73.27222708,
+      "is_forecast": false
+    },
+    {
+      "date": "1996-12",
+      "value": 73.8753025,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-01",
+      "value": 73.91513644,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-02",
+      "value": 73.97335137,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-03",
+      "value": 71.65927386,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-04",
+      "value": 72.57845092,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-05",
+      "value": 70.67896896,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-06",
+      "value": 71.91974147,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-07",
+      "value": 73.1540979,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-08",
+      "value": 71.54838028,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-09",
+      "value": 73.08458601,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-10",
+      "value": 74.51374329,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-11",
+      "value": 73.81178068,
+      "is_forecast": false
+    },
+    {
+      "date": "1997-12",
+      "value": 76.26295285,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-01",
+      "value": 73.11953251,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-02",
+      "value": 74.54625969,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-03",
+      "value": 74.3474971,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-04",
+      "value": 72.80058933,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-05",
+      "value": 70.78533198,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-06",
+      "value": 73.47592611,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-07",
+      "value": 73.98331859,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-08",
+      "value": 73.00605585,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-09",
+      "value": 73.42378328,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-10",
+      "value": 74.58596304,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-11",
+      "value": 75.40965439,
+      "is_forecast": false
+    },
+    {
+      "date": "1998-12",
+      "value": 77.44648937,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-01",
+      "value": 74.5247807,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-02",
+      "value": 77.25376253,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-03",
+      "value": 77.61589084,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-04",
+      "value": 74.03829827,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-05",
+      "value": 72.04271047,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-06",
+      "value": 74.90087124,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-07",
+      "value": 74.45370078,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-08",
+      "value": 74.56467949,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-09",
+      "value": 75.1690427,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-10",
+      "value": 75.53080704,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-11",
+      "value": 76.73874167,
+      "is_forecast": false
+    },
+    {
+      "date": "1999-12",
+      "value": 79.53447686,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-01",
+      "value": 75.51289445,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-02",
+      "value": 79.00002022,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-03",
+      "value": 77.88662993,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-04",
+      "value": 74.41863116,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-05",
+      "value": 75.55565665,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-06",
+      "value": 76.22681515,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-07",
+      "value": 75.78804868,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-08",
+      "value": 78.53345498,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-09",
+      "value": 77.77743886,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-10",
+      "value": 76.96039108,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-11",
+      "value": 77.7176547,
+      "is_forecast": false
+    },
+    {
+      "date": "2000-12",
+      "value": 79.28816827,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-01",
+      "value": 78.87834354,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-02",
+      "value": 78.83433912,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-03",
+      "value": 78.59291842,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-04",
+      "value": 76.56298391,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-05",
+      "value": 76.71657164,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-06",
+      "value": 76.91528761,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-07",
+      "value": 77.05134708,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-08",
+      "value": 78.00309092,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-09",
+      "value": 76.6587821,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-10",
+      "value": 77.87726869,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-11",
+      "value": 78.66040223,
+      "is_forecast": false
+    },
+    {
+      "date": "2001-12",
+      "value": 78.44223985,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-01",
+      "value": 78.5946565,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-02",
+      "value": 79.11981858,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-03",
+      "value": 78.30789642,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-04",
+      "value": 77.54629583,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-05",
+      "value": 76.62454147,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-06",
+      "value": 77.49265492,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-07",
+      "value": 78.76944761,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-08",
+      "value": 78.33573899,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-09",
+      "value": 78.05245581,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-10",
+      "value": 79.60632597,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-11",
+      "value": 80.27984648,
+      "is_forecast": false
+    },
+    {
+      "date": "2002-12",
+      "value": 81.00249874,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-01",
+      "value": 80.36823667,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-02",
+      "value": 82.54242042,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-03",
+      "value": 79.63874064,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-04",
+      "value": 78.3267475,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-05",
+      "value": 77.94139164,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-06",
+      "value": 78.94686337,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-07",
+      "value": 79.94442805,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-08",
+      "value": 79.39264661,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-09",
+      "value": 80.44630399,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-10",
+      "value": 81.61150309,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-11",
+      "value": 80.67337175,
+      "is_forecast": false
+    },
+    {
+      "date": "2003-12",
+      "value": 83.64250804,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-01",
+      "value": 82.0244434,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-02",
+      "value": 83.67612648,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-03",
+      "value": 84.02743419,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-04",
+      "value": 82.58807684,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-05",
+      "value": 80.36307675,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-06",
+      "value": 83.49922564,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-07",
+      "value": 83.11785207,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-08",
+      "value": 83.27613663,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-09",
+      "value": 83.5473286,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-10",
+      "value": 83.6771866,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-11",
+      "value": 84.94461131,
+      "is_forecast": false
+    },
+    {
+      "date": "2004-12",
+      "value": 86.62838059,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-01",
+      "value": 84.4170919,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-02",
+      "value": 86.57611431,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-03",
+      "value": 86.10185296,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-04",
+      "value": 83.14969355,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-05",
+      "value": 82.34158056,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-06",
+      "value": 85.71774142,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-07",
+      "value": 83.67994915,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-08",
+      "value": 85.58724107,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-09",
+      "value": 84.22785512,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-10",
+      "value": 82.18695361,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-11",
+      "value": 84.99265224,
+      "is_forecast": false
+    },
+    {
+      "date": "2005-12",
+      "value": 87.06577438,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-01",
+      "value": 84.69015409,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-02",
+      "value": 87.51053754,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-03",
+      "value": 86.77565038,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-04",
+      "value": 83.26779124,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-05",
+      "value": 84.1420867,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-06",
+      "value": 85.85896568,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-07",
+      "value": 84.69921271,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-08",
+      "value": 86.63268224,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-09",
+      "value": 85.99732727,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-10",
+      "value": 86.35484917,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-11",
+      "value": 87.04964157,
+      "is_forecast": false
+    },
+    {
+      "date": "2006-12",
+      "value": 86.43463189,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-01",
+      "value": 86.498882,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-02",
+      "value": 88.19709407,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-03",
+      "value": 87.63183082,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-04",
+      "value": 85.52896515,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-05",
+      "value": 86.21391437,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-06",
+      "value": 87.48025058,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-07",
+      "value": 87.50154075,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-08",
+      "value": 87.16163044,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-09",
+      "value": 87.1540346,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-10",
+      "value": 88.42371862,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-11",
+      "value": 88.52991089,
+      "is_forecast": false
+    },
+    {
+      "date": "2007-12",
+      "value": 89.02666168,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-01",
+      "value": 87.72760845,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-02",
+      "value": 88.33038351,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-03",
+      "value": 88.15210659,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-04",
+      "value": 88.10466816,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-05",
+      "value": 87.0540035,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-06",
+      "value": 86.27664718,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-07",
+      "value": 87.17505974,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-08",
+      "value": 86.04009606,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-09",
+      "value": 86.33530454,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-10",
+      "value": 87.14262214,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-11",
+      "value": 84.09288116,
+      "is_forecast": false
+    },
+    {
+      "date": "2008-12",
+      "value": 85.75650898,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-01",
+      "value": 84.2123948,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-02",
+      "value": 85.61377136,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-03",
+      "value": 85.82788788,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-04",
+      "value": 84.99825115,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-05",
+      "value": 84.04241688,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-06",
+      "value": 86.83315928,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-07",
+      "value": 86.98981734,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-08",
+      "value": 85.77748136,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-09",
+      "value": 86.76162049,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-10",
+      "value": 86.91892474,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-11",
+      "value": 85.54740983,
+      "is_forecast": false
+    },
+    {
+      "date": "2009-12",
+      "value": 88.65310026,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-01",
+      "value": 84.13696284,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-02",
+      "value": 88.86345506,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-03",
+      "value": 88.54518387,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-04",
+      "value": 87.64743048,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-05",
+      "value": 86.08759619,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-06",
+      "value": 90.36557512,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-07",
+      "value": 88.375559,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-08",
+      "value": 89.67883697,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-09",
+      "value": 90.87303611,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-10",
+      "value": 88.23955895,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-11",
+      "value": 90.50976647,
+      "is_forecast": false
+    },
+    {
+      "date": "2010-12",
+      "value": 92.07719478,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-01",
+      "value": 87.86290519,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-02",
+      "value": 90.44506752,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-03",
+      "value": 89.03145396,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-04",
+      "value": 87.44515986,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-05",
+      "value": 87.64560171,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-06",
+      "value": 89.59046606,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-07",
+      "value": 89.29393623,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-08",
+      "value": 91.10166494,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-09",
+      "value": 90.26352054,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-10",
+      "value": 89.31575162,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-11",
+      "value": 91.29784096,
+      "is_forecast": false
+    },
+    {
+      "date": "2011-12",
+      "value": 90.93736282,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-01",
+      "value": 87.80750663,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-02",
+      "value": 91.95659495,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-03",
+      "value": 90.00381376,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-04",
+      "value": 88.35329612,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-05",
+      "value": 90.4828873,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-06",
+      "value": 90.84894198,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-07",
+      "value": 91.70244116,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-08",
+      "value": 91.61373184,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-09",
+      "value": 90.13257357,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-10",
+      "value": 92.80879714,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-11",
+      "value": 92.67487652,
+      "is_forecast": false
+    },
+    {
+      "date": "2012-12",
+      "value": 91.64021325,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-01",
+      "value": 91.96411441,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-02",
+      "value": 92.01658783,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-03",
+      "value": 90.714481,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-04",
+      "value": 91.44544156,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-05",
+      "value": 91.73718564,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-06",
+      "value": 92.21565982,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-07",
+      "value": 94.19510314,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-08",
+      "value": 92.1591577,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-09",
+      "value": 92.3741996,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-10",
+      "value": 92.33926491,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-11",
+      "value": 93.93230716,
+      "is_forecast": false
+    },
+    {
+      "date": "2013-12",
+      "value": 93.77300528,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-01",
+      "value": 93.07999962,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-02",
+      "value": 94.35605375,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-03",
+      "value": 91.81379372,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-04",
+      "value": 93.62422501,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-05",
+      "value": 92.88404022,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-06",
+      "value": 93.74465714,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-07",
+      "value": 94.11792157,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-08",
+      "value": 93.96290619,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-09",
+      "value": 95.47609855,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-10",
+      "value": 94.02213288,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-11",
+      "value": 93.93109398,
+      "is_forecast": false
+    },
+    {
+      "date": "2014-12",
+      "value": 96.96963496,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-01",
+      "value": 93.37406014,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-02",
+      "value": 96.55029971,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-03",
+      "value": 93.76070335,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-04",
+      "value": 95.53837881,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-05",
+      "value": 92.97038443,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-06",
+      "value": 97.62309678,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-07",
+      "value": 97.62596877,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-08",
+      "value": 96.06493625,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-09",
+      "value": 97.3454181,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-10",
+      "value": 95.51408469,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-11",
+      "value": 94.96314479,
+      "is_forecast": false
+    },
+    {
+      "date": "2015-12",
+      "value": 98.72721324,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-01",
+      "value": 93.36402508,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-02",
+      "value": 98.34579803,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-03",
+      "value": 97.38248896,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-04",
+      "value": 96.95911193,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-05",
+      "value": 96.38184474,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-06",
+      "value": 97.11417248,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-07",
+      "value": 96.39729324,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-08",
+      "value": 99.59259113,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-09",
+      "value": 97.38798779,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-10",
+      "value": 96.00959411,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-11",
+      "value": 98.03183976,
+      "is_forecast": false
+    },
+    {
+      "date": "2016-12",
+      "value": 99.43975794,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-01",
+      "value": 96.03798567,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-02",
+      "value": 97.7389967,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-03",
+      "value": 99.72665027,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-04",
+      "value": 97.4919893,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-05",
+      "value": 99.98209669,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-06",
+      "value": 101.7945773,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-07",
+      "value": 99.74474432,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-08",
+      "value": 99.99211614,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-09",
+      "value": 100.9256945,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-10",
+      "value": 99.28017754,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-11",
+      "value": 101.952095,
+      "is_forecast": false
+    },
+    {
+      "date": "2017-12",
+      "value": 100.369457,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-01",
+      "value": 98.14955498,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-02",
+      "value": 99.76439004,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-03",
+      "value": 99.94667882,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-04",
+      "value": 98.96686349,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-05",
+      "value": 99.68446993,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-06",
+      "value": 100.7014229,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-07",
+      "value": 101.1100248,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-08",
+      "value": 101.4721409,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-09",
+      "value": 100.1706137,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-10",
+      "value": 100.1283857,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-11",
+      "value": 100.4757904,
+      "is_forecast": false
+    },
+    {
+      "date": "2018-12",
+      "value": 100.1889565,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-01",
+      "value": 99.50703067,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-02",
+      "value": 100.5093876,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-03",
+      "value": 99.36554203,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-04",
+      "value": 100.4128642,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-05",
+      "value": 100.1338446,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-06",
+      "value": 101.0769485,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-07",
+      "value": 102.1433635,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-08",
+      "value": 102.0894709,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-09",
+      "value": 100.8641038,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-10",
+      "value": 100.3304161,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-11",
+      "value": 101.0893547,
+      "is_forecast": false
+    },
+    {
+      "date": "2019-12",
+      "value": 101.5370354,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-01",
+      "value": 94.00303441,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-02",
+      "value": 95.26777666,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-03",
+      "value": 91.16988624,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-04",
+      "value": 83.71168557,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-05",
+      "value": 86.40740445,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-06",
+      "value": 90.1085233,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-07",
+      "value": 92.1933215,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-08",
+      "value": 91.79029788,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-09",
+      "value": 93.26573672,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-10",
+      "value": 92.30966957,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-11",
+      "value": 93.10962359,
+      "is_forecast": false
+    },
+    {
+      "date": "2020-12",
+      "value": 93.9413935,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-01",
+      "value": 92.82935465,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-02",
+      "value": 94.29744848,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-03",
+      "value": 95.70221673,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-04",
+      "value": 95.76434822,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-05",
+      "value": 96.10552288,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-06",
+      "value": 98.92794072,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-07",
+      "value": 98.55005241,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-08",
+      "value": 98.36182688,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-09",
+      "value": 99.33323,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-10",
+      "value": 98.47535681,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-11",
+      "value": 99.56712102,
+      "is_forecast": false
+    },
+    {
+      "date": "2021-12",
+      "value": 101.0391472,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-01",
+      "value": 97.20440742,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-02",
+      "value": 100.4560545,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-03",
+      "value": 99.22200407,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-04",
+      "value": 97.92064117,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-05",
+      "value": 99.20107731,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-06",
+      "value": 101.005951,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-07",
+      "value": 100.2310303,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-08",
+      "value": 100.7926257,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-09",
+      "value": 101.0685042,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-10",
+      "value": 98.84031117,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-11",
+      "value": 100.3742349,
+      "is_forecast": false
+    },
+    {
+      "date": "2022-12",
+      "value": 100.9519866,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-01",
+      "value": 97.93060614,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-02",
+      "value": 101.5532538,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-03",
+      "value": 101.008604,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-04",
+      "value": 100.0299591,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-05",
+      "value": 101.4492705,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-06",
+      "value": 103.1440374,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-07",
+      "value": 101.7919404,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-08",
+      "value": 102.0552874,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-09",
+      "value": 102.0165383,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-10",
+      "value": 101.4652879,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-11",
+      "value": 102.3705967,
+      "is_forecast": false
+    },
+    {
+      "date": "2023-12",
+      "value": 102.5588141,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-01",
+      "value": 99.74121917,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-02",
+      "value": 101.9049041,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-03",
+      "value": 101.3225855,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-04",
+      "value": 102.1538544,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-05",
+      "value": 103.1380782,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-06",
+      "value": 103.8081855,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-07",
+      "value": 103.991535,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-08",
+      "value": 103.5220298,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-09",
+      "value": 103.3970747,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-10",
+      "value": 103.7181635,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-11",
+      "value": 103.3433301,
+      "is_forecast": false
+    },
+    {
+      "date": "2024-12",
+      "value": 103.5651367,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-01",
+      "value": 101.6982451,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-02",
+      "value": 103.1904377,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-03",
+      "value": 101.9958436,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-04",
+      "value": 103.2565604,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-05",
+      "value": 103.1784799,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-06",
+      "value": 105.3992392,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-07",
+      "value": 105.0993745,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-08",
+      "value": 104.1682766,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-09",
+      "value": 105.5270001,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-10",
+      "value": 104.1238836,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-11",
+      "value": 103.9141068,
+      "is_forecast": false
+    },
+    {
+      "date": "2025-12",
+      "value": 105.8889254,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-01",
+      "value": 102.4277262,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-02",
+      "value": 104.4247164,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-03",
+      "value": 101.8897586,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-04",
+      "value": 99.93443526,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-05",
+      "value": 99.73037644,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-06",
+      "value": 101.5475389,
+      "is_forecast": false
+    },
+    {
+      "date": "2026-07",
+      "value": 101.6986369,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-08",
+      "value": 104.5661653,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-09",
+      "value": 104.7470198,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-10",
+      "value": 103.633129,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-11",
+      "value": 104.3547095,
+      "is_forecast": true
+    },
+    {
+      "date": "2026-12",
+      "value": 105.4725923,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-01",
+      "value": 102.8425511,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-02",
+      "value": 105.0185226,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-03",
+      "value": 103.9534423,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-04",
+      "value": 104.6782603,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-05",
+      "value": 104.9665523,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-06",
+      "value": 106.4631956,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-07",
+      "value": 106.1288297,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-08",
+      "value": 106.0207074,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-09",
+      "value": 106.1860466,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-10",
+      "value": 104.9876514,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-11",
+      "value": 105.7587197,
+      "is_forecast": true
+    },
+    {
+      "date": "2027-12",
+      "value": 106.9042211,
+      "is_forecast": true
+    }
+  ]
+}

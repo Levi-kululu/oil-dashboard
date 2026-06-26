@@ -1,0 +1,2979 @@
+{
+  "response": {
+    "total": 420,
+    "dateFormat": "YYYY-MM",
+    "frequency": "monthly",
+    "data": [
+      {
+        "period": "2027-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 81.51819134,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 81.62094922,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 81.22207956,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 80.59333095,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 80.49664718,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 80.33658441,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 79.5988497,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 79.54870575,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 79.28621263,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 78.90465678,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 78.79008099,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 78.16729386,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 77.8320891,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 77.61680258,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 76.73299224,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.97501645,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.82777062,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.29775919,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.04759566,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.36077926,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.40725099,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.14286218,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 76.55585654,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.99378181,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 77.90859452,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 78.6247745,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 78.31263994,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 78.3479396,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 78.4125291,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 77.88473736,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 76.45631537,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.70296365,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.56754447,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.71392739,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.49260179,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.10127357,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.14880297,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.41548715,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.32629499,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.48090565,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.912501,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.45047931,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.78232539,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.38771913,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.60127322,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.67599845,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.19999959,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 73.26315066,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.52079507,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 75.45530088,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.73081621,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.38632576,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 73.95422509,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 74.04047143,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 73.71471891,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 73.02368683,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 73.00000482,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 73.28474533,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 73.18192675,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.88665776,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 71.60912518,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 73.22133743,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.75477435,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.1814237,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 71.79428263,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.15978916,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 71.2574428,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.88106961,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.42145513,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 71.32569256,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.45831904,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.92115322,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.04892503,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.73425315,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.21853714,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.13815056,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.16081305,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.73239107,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 68.73663481,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 68.82698159,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 68.35310635,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 68.20598848,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.11517372,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 67.84087888,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 67.38457489,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 67.39977217,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.4670328,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.63960023,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.84932652,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.65077023,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.26592775,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 63.55213074,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.18461508,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.56373978,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.21448804,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.60263641,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.81726819,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.80454819,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 72.11810651,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 71.60575594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 71.73389886,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.73005289,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.81771993,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.65236147,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.39504979,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.08181762,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.82829799,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.90946454,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 71.03171305,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 71.0165425,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 70.27135507,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.74682199,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.98036442,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 69.68611621,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 68.71183245,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 68.27237261,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 68.07799032,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 67.8353194,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 67.45123547,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.99886155,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.95085639,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 67.55929833,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 67.05811136,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.194693,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.32375629,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.77819368,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.22953933,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.18497139,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.534973,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.88828371,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.87504729,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.69712842,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.95945136,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.88287731,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.06841488,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.38602331,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.25814365,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.12325052,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.21040198,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.08343207,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.22556664,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.60181111,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.68441536,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.21876069,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.86526036,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.90858339,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.62618954,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.22464343,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.89015313,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.61284462,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.22832635,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.86947872,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.95218683,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.00676961,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.75963456,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.80859085,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.46395699,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.08473489,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 66.01039854,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.11217876,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 65.0673318,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 64.80754114,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 64.76336876,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 63.97344531,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 63.70280476,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 63.33852828,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 63.41340691,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 62.91199989,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 63.5566314,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 63.61503222,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 62.75442401,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 62.52830788,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 62.35733943,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 62.47685469,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 61.82096743,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 61.61947111,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 61.37724422,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 61.00225898,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.8126046,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 61.04089927,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 61.48922954,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 61.42202321,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.93339237,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.68323054,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.22596921,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.21336166,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.71081487,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.11627875,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.16445387,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.94190669,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.49796334,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.42927237,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.35951951,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 60.02282968,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.73157822,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.04778468,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.77435487,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.31433422,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.08518225,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.77798242,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.16569156,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.19508141,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.65362528,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.35257664,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.22408222,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.39743564,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 59.06380551,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.76276303,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.72750445,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.87962472,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.39855753,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.95813204,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.62223726,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.45798673,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 58.10820177,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 57.74665768,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 57.38414864,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 57.85448341,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 57.75512371,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 57.31713809,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.86305229,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 57.25544528,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.64828933,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.4571836,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.5772015,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.40743098,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.51910343,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.83737204,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.0917153,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.80059554,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.4643498,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.84605724,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.25783362,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 57.08195913,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.47938393,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.66335867,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.23276157,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.40963045,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.395248,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.39798623,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.39816894,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.07498033,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.56271368,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.910308,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.60023632,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.33595716,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.10197967,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.0001841,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.15877067,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.90811223,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.02439714,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.71718455,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.66733829,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.81150733,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.0174601,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.62770067,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.81763645,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 56.11062568,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.86155667,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.22289787,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.20681033,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.89242677,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.15703657,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.1401811,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.87551571,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.06764267,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.1253349,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 53.85544133,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.79557132,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.40087174,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.85584133,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.4976269,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.27990233,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.94595558,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.93013714,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.65564294,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.90855645,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.46595,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 55.100775,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.215286,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.16179119,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.96762023,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.753177,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.0251191,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.228638,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.46635013,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.52014431,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.4043391,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.88383036,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 54.14581985,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 53.7709023,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 53.44054126,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 53.08213495,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 53.08645933,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 52.47793893,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 52.59012811,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 52.82552383,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 53.17042713,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 53.13500934,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 52.6899167,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 52.4721694,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 52.27932266,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 52.15501452,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.47305321,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.73515351,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.71839236,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.88587418,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.96247158,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 52.1700502,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.47194676,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.8838601,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.76123938,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.78782969,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.60274317,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.96959084,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.89630521,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.54200928,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.90601863,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.20286648,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.30861719,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.74784866,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.1379918,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.05988613,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.80726623,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.13686265,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 51.34111119,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.59602198,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.4880957,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.29557969,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.33946817,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.03234729,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.98816755,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.97293684,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.22147207,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.05671445,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.13159055,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 50.12111325,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.88378289,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.39011282,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.84990906,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.74619144,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.05516281,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.9629711,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.52297637,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.69529422,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.93202765,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.19218992,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.18274348,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.20564658,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.24491997,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.51022626,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.18755752,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.2499862,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.64370041,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.98260653,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.77945655,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.42807479,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.53364827,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.65803757,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.70872924,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.27686964,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 49.00386327,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.94644106,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.56911025,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.13094333,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.35713993,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.86091463,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.13307798,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.65656916,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.44982437,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.64704246,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.34602849,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.53438472,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 48.41326504,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.97684061,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.61089539,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.12639087,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.55113656,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.53549112,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.4350487,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.53525736,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.46088118,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.46582121,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.29745716,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 47.0718679,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.89832351,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.23511869,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.8436351,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.15304224,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.26930216,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 45.56840743,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 45.93317473,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.45299935,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.04279056,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.504355,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.2501626,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.5514135,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 46.11394588,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 45.71868137,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 45.23885988,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 45.0336214,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.9217381,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 45.09458426,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.7816526,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.52898534,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.71093365,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.87430641,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 45.08690444,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-12",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.75616387,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-11",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.88575267,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-10",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.52271619,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-09",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 43.95189833,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-08",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.01078645,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-07",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.13216577,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-06",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 43.80949167,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-05",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.25620307,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-04",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.358236,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-03",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.54599013,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-02",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.62637814,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-01",
+        "seriesId": "PAPR_NONOPEC",
+        "seriesDescription": "Total non-OPEC Liquids Petroleum Production",
+        "value": 44.7386269,
+        "unit": "million barrels per day"
+      }
+    ],
+    "description": "Monthly short term (18 month) projections using STEO model.  \r\n        Report and interactive projection data browser:  STEO (www.eia.gov/steo/)",
+    "id": "steo"
+  },
+  "request": {
+    "command": "/v2/seriesid/STEO.PAPR_NONOPEC.M",
+    "params": {
+      "frequency": "monthly",
+      "data": [
+        "value"
+      ],
+      "facets": {
+        "seriesId": [
+          "PAPR_NONOPEC"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "sort": [
+        {
+          "column": "period",
+          "direction": "desc"
+        }
+      ],
+      "offset": 0,
+      "length": 5000,
+      "api_key": "4ZzZPNEu36qhqtCuUGhOCqsxZXegjmR6AKO2hfZR"
+    },
+    "route": "steo"
+  },
+  "apiVersion": "2.1.13",
+  "ExcelAddInVersion": "2.1.0"
+}

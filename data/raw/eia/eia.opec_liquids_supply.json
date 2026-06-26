@@ -1,0 +1,2979 @@
+{
+  "response": {
+    "total": 420,
+    "dateFormat": "YYYY-MM",
+    "frequency": "monthly",
+    "data": [
+      {
+        "period": "2027-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.36240263,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.35910147,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.43589031,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.43312703,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.53006405,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.50706871,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.4691305,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.33578806,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.31272325,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.1895672,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.06181942,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2027-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.62835153,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.80358149,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.96778652,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.29708646,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 21.70680423,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 20.49873777,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 18.93507496,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 19.14702785,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 19.35861352,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 20.13065915,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.17310428,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.753,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2026-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.9484,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.9889,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.7904,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.0134,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.2616,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.0994,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.0676,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.4406,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.013,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.641,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.8124,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.5661,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2025-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.4403,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.493,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.3401,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.3261,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.8274,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.5572,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.6386,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.201,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.6022,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.7533,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.7946,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.4662,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2024-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.1514,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.3611,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.4313,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.3649,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.4556,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.7859,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.9514,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.7967,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.5837,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.117,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.0451,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.8,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2023-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.4971,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.047,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.0643,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.3692,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.7703,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.6286,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.718,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.498,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.3702,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.8493,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.547,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.9081,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2022-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.2592,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.199,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.1521,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.81,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.5389,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.2298,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.2568,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.629,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.1198,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.631,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.6303,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.518,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2021-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.9423,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.8522,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.6898,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.0458,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.4869,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.3519,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.6406,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.0429,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.8002,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.5038,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.7064,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.9296,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2020-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.5735,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.9673,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.0755,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.195,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.8056,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.3321,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.2032,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.5676,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.4737,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.8174,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.7358,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.1478,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2019-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.1046,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.8638,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.6575,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.0819,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.9671,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.854,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.6611,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.6548,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.664,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.7676,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.8082,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.9271,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2018-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.035,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.7801,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.0111,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.1312,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.3547,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.2274,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.3859,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.1769,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.7655,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.2708,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.2181,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.5413,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2017-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.6929,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.1227597,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.3502167,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 32.0195527,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.4981987,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.4723627,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.6098267,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.4677477,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.0723067,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.3707587,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.2576297,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.1382217,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2016-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.3753967,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.05132169,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.01752369,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.86668269,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.01513369,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.65959869,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.99572069,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.85426369,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.52193069,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.29524669,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.13428369,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.35212769,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2015-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.43660369,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.95627585,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.66176485,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.19930285,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.87693385,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.43799885,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.25106285,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.02763585,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.06068385,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.90429885,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.95431385,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.55201685,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2014-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.49966985,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.82224337,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.63056237,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.16183637,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.08183337,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.87818237,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.91650637,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.71844337,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.78449637,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.88700137,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.41025437,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.34127537,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2013-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.35067537,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.68009556,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.07027956,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.06601656,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.68683856,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.85606956,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.78043356,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.82989756,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.70098756,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 31.05500156,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.87717856,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.58590256,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2012-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.34238056,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.11818364,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.07233964,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.35223364,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.49847264,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.49640364,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.45649664,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.15631164,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.54621564,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.31762064,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.32420064,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.76021664,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2011-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.80210064,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.05321322,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.86881022,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.88203922,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.89332822,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.78916422,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.72185022,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.87817722,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.64722622,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.69502222,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.70817722,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.79394922,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2010-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.71570722,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.523926,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.526598,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.486786,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.475164,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.516066,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.460135,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.24178,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.141012,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.070659,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.84919,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.892703,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2009-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.911153,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.526846,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.111488,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.708222,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.737952,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.972195,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.08519,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.698794,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.560963,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.25493,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.553974,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.345011,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2008-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.266043,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.361865,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.153166,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.903245,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.809472,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.280777,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.357693,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.111004,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.224091,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.409814,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.23765,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.244416,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2007-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.284182,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.653594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.758594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.087594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.220594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.544594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.442594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.357594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.004594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.226594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.219594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.358594,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2006-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.314794,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.655512,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.751006,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.843292,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.166004,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.916237,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 30.060788,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.941656,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.79037,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.718033,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.591826,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.483359,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2005-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.362116,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.386019,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.169265,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.685506,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.673864,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.174634,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.423623,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 29.02181,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.105351,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.322529,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.208214,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.251976,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2004-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.354227,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.93555138,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.33143757,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.34036286,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.62659572,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.19828343,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.6377489,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.4113645,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.00765822,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.82022513,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.61318683,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.17245584,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2003-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.82570024,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.59356272,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.73091997,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.56677457,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.79485947,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.97576352,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.15840661,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.55676877,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.80294432,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.93773137,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.12958888,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.92168538,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2002-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.91813633,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.40776949,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.3351521,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.45794193,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.53108661,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.32115247,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.79491587,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.51404414,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.9779575,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.16624797,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.78650945,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.13787207,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2001-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.51028458,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.13553445,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.57649101,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.63285714,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.37603143,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 28.3728848,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.4286112,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.18324541,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.47718903,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.94798572,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.08110163,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.19669522,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "2000-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.53869571,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.50370134,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.42916449,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.92403381,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.86181683,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.85154926,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.61628004,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.08618468,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.5838972,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.58352334,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.75851361,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.90769374,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1999-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.47723404,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.16116355,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.43833959,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.17320822,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.32830822,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.24790899,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.5652602,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.67739322,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.19099737,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.16934771,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.17623771,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 27.23723771,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1998-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.78058072,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.78299371,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.16520879,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.38206047,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.24302842,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 26.23454383,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.10057082,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.09091848,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.6207121,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.73528164,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.48389394,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.30989744,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1997-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.08808104,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 25.06545737,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.59681608,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.48953115,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.38356653,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.37000436,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.3804714,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.2077404,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.04704939,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.01027748,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.20695527,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.12446136,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1996-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.99218553,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.11312286,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.92941569,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.29364162,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.09364162,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.30083529,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.0497931,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.70188353,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 24.3855907,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.86873711,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.36188353,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.73984306,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1995-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.59188353,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.56382139,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.62806822,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.62331061,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.52011117,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.06360379,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.30927856,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.46301654,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.37296503,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.25424922,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.42658896,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.33950301,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1994-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.39425496,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-12",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.888002,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-11",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.583577,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-10",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.874824,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-09",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.924213,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-08",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.839776,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-07",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.85409,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-06",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.453829,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-05",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.270997,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-04",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.058739,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-03",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 22.605658,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-02",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.181526,
+        "unit": "million barrels per day"
+      },
+      {
+        "period": "1993-01",
+        "seriesId": "PAPR_OPEC",
+        "seriesDescription": "Total OPEC Petroleum Supply",
+        "value": 23.050548,
+        "unit": "million barrels per day"
+      }
+    ],
+    "description": "Monthly short term (18 month) projections using STEO model.  \r\n        Report and interactive projection data browser:  STEO (www.eia.gov/steo/)",
+    "id": "steo"
+  },
+  "request": {
+    "command": "/v2/seriesid/STEO.PAPR_OPEC.M",
+    "params": {
+      "frequency": "monthly",
+      "data": [
+        "value"
+      ],
+      "facets": {
+        "seriesId": [
+          "PAPR_OPEC"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "sort": [
+        {
+          "column": "period",
+          "direction": "desc"
+        }
+      ],
+      "offset": 0,
+      "length": 5000,
+      "api_key": "4ZzZPNEu36qhqtCuUGhOCqsxZXegjmR6AKO2hfZR"
+    },
+    "route": "steo"
+  },
+  "apiVersion": "2.1.13",
+  "ExcelAddInVersion": "2.1.0"
+}

@@ -1,0 +1,427 @@
+{
+  "as_of": "2026-06-26T12:32:10Z",
+  "status": {
+    "overall": "ok",
+    "counts": {
+      "ok": 17
+    }
+  },
+  "latest_eia_week": "2026-06-19",
+  "cards": [
+    {
+      "series_id": "eia.us_crude_commercial_stocks.metrics",
+      "name": "US Commercial Crude Oil Stocks Metrics",
+      "category": "inventory",
+      "unit": "kbbl",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WCESTUS1.W",
+      "source_tier": "official",
+      "data_nature": "derived",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 412134.0,
+        "change": -6088.0,
+        "change_pct": -1.456,
+        "change_4w_avg": -7388.0,
+        "yoy_change": -2972.0,
+        "yoy_change_pct": -0.716,
+        "seasonal_5y_min": 415106.0,
+        "seasonal_5y_max": 460696.0,
+        "seasonal_5y_avg": 439480.0,
+        "seasonal_deviation": -27346.0,
+        "seasonal_percentile": 0.0
+      }
+    },
+    {
+      "series_id": "eia.cushing_stocks.metrics",
+      "name": "Cushing Crude Oil Stocks Metrics",
+      "category": "inventory",
+      "unit": "kbbl",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.W_EPC0_SAX_YCUOK_MBBL.W",
+      "source_tier": "official",
+      "data_nature": "derived",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 18957.0,
+        "change": -1077.0,
+        "change_pct": -5.376,
+        "change_4w_avg": -1016.75,
+        "yoy_change": -3267.0,
+        "yoy_change_pct": -14.7,
+        "seasonal_5y_min": 21261.0,
+        "seasonal_5y_max": 43244.0,
+        "seasonal_5y_avg": 32177.2,
+        "seasonal_deviation": -13220.2,
+        "seasonal_percentile": 0.0
+      }
+    },
+    {
+      "series_id": "eia.us_gasoline_stocks.metrics",
+      "name": "US Total Motor Gasoline Stocks Metrics",
+      "category": "inventory",
+      "unit": "kbbl",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WGTSTUS1.W",
+      "source_tier": "official",
+      "data_nature": "derived",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 216299.0,
+        "change": 2064.0,
+        "change_pct": 0.963,
+        "change_4w_avg": 1177.0,
+        "yoy_change": -11639.0,
+        "yoy_change_pct": -5.106,
+        "seasonal_5y_min": 221608.0,
+        "seasonal_5y_max": 241572.0,
+        "seasonal_5y_avg": 229401.8,
+        "seasonal_deviation": -13102.8,
+        "seasonal_percentile": 0.0
+      }
+    },
+    {
+      "series_id": "eia.us_distillate_stocks.metrics",
+      "name": "US Distillate Fuel Oil Stocks Metrics",
+      "category": "inventory",
+      "unit": "kbbl",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WDISTUS1.W",
+      "source_tier": "official",
+      "data_nature": "derived",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 106116.0,
+        "change": 3064.0,
+        "change_pct": 2.973,
+        "change_4w_avg": 1329.25,
+        "yoy_change": 784.0,
+        "yoy_change_pct": 0.744,
+        "seasonal_5y_min": 105332.0,
+        "seasonal_5y_max": 137076.0,
+        "seasonal_5y_avg": 118096.6,
+        "seasonal_deviation": -11980.6,
+        "seasonal_percentile": 20.0
+      }
+    },
+    {
+      "series_id": "eia.us_spr.metrics",
+      "name": "US Strategic Petroleum Reserve Metrics",
+      "category": "inventory",
+      "unit": "kbbl",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WCSSTUS1.W",
+      "source_tier": "official",
+      "data_nature": "derived",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 331191.0,
+        "change": -9060.0,
+        "change_pct": -2.663,
+        "change_4w_avg": -8480.25,
+        "yoy_change": -71335.0,
+        "yoy_change_pct": -17.722,
+        "seasonal_5y_min": 348617.0,
+        "seasonal_5y_max": 622487.0,
+        "seasonal_5y_avg": 448739.0,
+        "seasonal_deviation": -117548.0,
+        "seasonal_percentile": 0.0
+      }
+    }
+  ],
+  "context": [
+    {
+      "series_id": "eia.us_crude_production",
+      "name": "US Field Production of Crude Oil",
+      "category": "supply",
+      "unit": "kbd",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WCRFPUS2.W",
+      "source_tier": "official",
+      "data_nature": "fact",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 13819.0
+      }
+    },
+    {
+      "series_id": "eia.us_refinery_utilization",
+      "name": "US Refinery Utilization",
+      "category": "refining",
+      "unit": "pct",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WPULEUS3.W",
+      "source_tier": "official",
+      "data_nature": "fact",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 96.1
+      }
+    },
+    {
+      "series_id": "eia.us_crude_net_imports",
+      "name": "US Crude Oil Net Imports",
+      "category": "trade",
+      "unit": "kbd",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WCRNTUS2.W",
+      "source_tier": "official",
+      "data_nature": "fact",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 901.0
+      }
+    },
+    {
+      "series_id": "eia.us_gasoline_product_supplied",
+      "name": "US Gasoline Product Supplied",
+      "category": "demand",
+      "unit": "kbd",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WGFUPUS2.W",
+      "source_tier": "official",
+      "data_nature": "official_estimate",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 8775.0
+      }
+    },
+    {
+      "series_id": "eia.us_distillate_product_supplied",
+      "name": "US Distillate Product Supplied",
+      "category": "demand",
+      "unit": "kbd",
+      "frequency": "weekly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/PET.WDIUPUS2.W",
+      "source_tier": "official",
+      "data_nature": "official_estimate",
+      "is_forecast": false,
+      "is_proxy": false,
+      "latest_observation": "2026-06-19",
+      "metrics": {
+        "date": "2026-06-19",
+        "value": 3533.0
+      }
+    }
+  ],
+  "steo": [
+    {
+      "series_id": "eia.world_liquids_supply",
+      "name": "World Liquid Fuels Supply",
+      "category": "supply",
+      "unit": "mbd",
+      "frequency": "monthly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/STEO.PAPR_WORLD.M",
+      "source_tier": "official_forecast",
+      "data_nature": "official_estimate_or_forecast",
+      "is_forecast": true,
+      "is_proxy": false,
+      "latest_observation": "2027-12",
+      "metrics": {
+        "date": "2027-12",
+        "value": 110.880594,
+        "is_forecast": true
+      }
+    },
+    {
+      "series_id": "eia.world_liquids_demand",
+      "name": "World Liquid Fuels Demand",
+      "category": "demand",
+      "unit": "mbd",
+      "frequency": "monthly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/STEO.PATC_WORLD.M",
+      "source_tier": "official_forecast",
+      "data_nature": "official_estimate_or_forecast",
+      "is_forecast": true,
+      "is_proxy": false,
+      "latest_observation": "2027-12",
+      "metrics": {
+        "date": "2027-12",
+        "value": 106.9042211,
+        "is_forecast": true
+      }
+    },
+    {
+      "series_id": "eia.opec_liquids_supply",
+      "name": "OPEC Liquid Fuels Supply",
+      "category": "supply",
+      "unit": "mbd",
+      "frequency": "monthly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/STEO.PAPR_OPEC.M",
+      "source_tier": "official_forecast",
+      "data_nature": "official_estimate_or_forecast",
+      "is_forecast": true,
+      "is_proxy": false,
+      "latest_observation": "2027-12",
+      "metrics": {
+        "date": "2027-12",
+        "value": 29.36240263,
+        "is_forecast": true
+      }
+    },
+    {
+      "series_id": "eia.non_opec_liquids_supply",
+      "name": "Non-OPEC Liquid Fuels Supply",
+      "category": "supply",
+      "unit": "mbd",
+      "frequency": "monthly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/STEO.PAPR_NONOPEC.M",
+      "source_tier": "official_forecast",
+      "data_nature": "official_estimate_or_forecast",
+      "is_forecast": true,
+      "is_proxy": false,
+      "latest_observation": "2027-12",
+      "metrics": {
+        "date": "2027-12",
+        "value": 81.51819134,
+        "is_forecast": true
+      }
+    },
+    {
+      "series_id": "eia.us_commercial_stocks_monthly",
+      "name": "US Commercial Stocks Monthly",
+      "category": "inventory",
+      "unit": "mbbl",
+      "frequency": "monthly",
+      "source": "EIA",
+      "source_url": "https://api.eia.gov/v2/seriesid/STEO.PASC_US.M",
+      "source_tier": "official_forecast",
+      "data_nature": "official_estimate_or_forecast",
+      "is_forecast": true,
+      "is_proxy": false,
+      "latest_observation": "2027-12",
+      "metrics": {
+        "date": "2027-12",
+        "value": 1294.172,
+        "is_forecast": true
+      }
+    },
+    {
+      "series_id": "derived.world_liquids_supply_demand_balance",
+      "name": "World Liquid Fuels Supply-Demand Balance",
+      "category": "inventory",
+      "unit": "mbd",
+      "frequency": "monthly",
+      "source": "EIA STEO derived",
+      "source_url": "https://api.eia.gov/v2/seriesid/STEO.PAPR_WORLD.M",
+      "source_tier": "official_derived",
+      "data_nature": "derived",
+      "is_forecast": true,
+      "is_proxy": false,
+      "latest_observation": "2027-12",
+      "metrics": {
+        "date": "2027-12",
+        "value": 3.9764,
+        "is_forecast": true
+      }
+    }
+  ],
+  "wpsr": {
+    "status": "ok",
+    "release_date": "2026-06-24",
+    "week_ending": "2026-06-19",
+    "source_pdf": "C:\\Users\\LeVi\\Desktop\\wpsrall（6.19）.pdf",
+    "key_sentences": [
+      {
+        "topic": "refinery",
+        "source_text": "U.S. crude oil refinery inputs averaged 17.1 million barrels per day during the week ending June 19, 2026, which was 81 thousand barrels per day less than the previous week’s average. Refineries operated at 96.1% of their operable capacity last week. Gasoline production decreased last week, averaging 9.5 million barrels per day. Distillate fuel production increased, averaging 5.2 million barrels per day.",
+        "interpretation": "炼厂负荷处在高位，说明原油持续进入加工端；如果商业原油同步去库，这对 WTI 偏利多，也支撑炼厂对原油的实际需求。",
+        "signal": "bullish",
+        "table_ref": "Highlights"
+      },
+      {
+        "topic": "crude_inventory",
+        "source_text": "U.S. commercial crude oil inventories (excluding those in the Strategic Petroleum Reserve) decreased by 6.1 million barrels from the previous week. At 412.1 million barrels, U.S. crude oil inventories are about 7% below the five-year average for this time of year.",
+        "interpretation": "商业原油去库是本周最核心的偏利多信号，代表美国原油平衡偏紧；若库存低于五年均值，WTI 对该数据更敏感。",
+        "signal": "bullish",
+        "table_ref": "Highlights / Table 1"
+      },
+      {
+        "topic": "cushing",
+        "source_text": "Cushing4 ................................... 19.0 20.0 -1.1 22.2 -14.7 33.9 -44.1",
+        "interpretation": "库欣库存下降会强化 WTI 交割地紧张感，支撑近月合约和月差，是比全国库存更贴近 WTI 定价结构的利多信号。",
+        "signal": "bullish",
+        "table_ref": "Table 4"
+      },
+      {
+        "topic": "gasoline",
+        "source_text": "Total motor gasoline inventories increased by 2.1 million barrels from last week and are 5% below the five-year average for this time of year.",
+        "interpretation": "汽油累库说明炼厂产出没有被终端充分吸收，对汽油裂解价差偏利空；若库存仍低于五年均值，利空幅度会被部分缓冲。",
+        "signal": "bearish",
+        "table_ref": "Highlights / Table 1"
+      },
+      {
+        "topic": "distillate",
+        "source_text": "Distillate fuel inventories increased by 3.1 million barrels last week and are about 10% below the five-year average for this time of year.",
+        "interpretation": "馏分油累库说明柴油供应压力缓解或需求不够强，对柴油裂解价差偏利空；若库存仍偏低，利空不一定持续。",
+        "signal": "bearish",
+        "table_ref": "Highlights / Table 1"
+      },
+      {
+        "topic": "demand",
+        "source_text": "Total products supplied over the last four-week period averaged 20.5 million barrels per day, up by 2.1% from the same period last year. Over the past four weeks, motor gasoline product supplied averaged 8.8 million barrels per day, down by 3.0% from the same period last year. Distillate fuel product supplied averaged 3.6 million barrels per day over the past four weeks, up by 3.2% from the same period last year. Jet fuel product supplied was up 0.9% compared with the same four-week period last year.",
+        "interpretation": "需求结构分化：汽油需求偏弱、馏分油需求偏强。原油端利多需要打折看，成品油内部更偏向柴油强于汽油。",
+        "signal": "mixed",
+        "table_ref": "Highlights / Table 1"
+      },
+      {
+        "topic": "price",
+        "source_text": "The national average retail price for regular gasoline decreased to $3.914 per gallon on June 22, 2026, $0.138 less than last week’s price, and $0.701 more than the year-ago price. The national average retail diesel fuel price decreased $0.227 to $4.832 per gallon, $1.057 more than the price one year ago.",
+        "interpretation": "价格周环比回落说明市场没有完全交易库存利多，宏观、风险溢价或未来供需预期可能压过了本周库存信号。",
+        "signal": "bearish",
+        "table_ref": "Highlights / Tables 11-14"
+      }
+    ],
+    "error": null
+  },
+  "chart_series": {
+    "commercial_crude": "data/normalized/series/eia.us_crude_commercial_stocks.metrics.json",
+    "cushing": "data/normalized/series/eia.cushing_stocks.metrics.json",
+    "products": [
+      "data/normalized/series/eia.us_gasoline_stocks.metrics.json",
+      "data/normalized/series/eia.us_distillate_stocks.metrics.json"
+    ],
+    "world_balance": "data/normalized/series/derived.world_liquids_supply_demand_balance.json"
+  }
+}
